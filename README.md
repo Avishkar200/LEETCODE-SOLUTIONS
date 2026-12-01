@@ -45,6 +45,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0860-lemonade-change) |
+| [0896-monotonic-array](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0976-largest-perimeter-triangle) |
