@@ -200,6 +200,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting
 |  |
@@ -286,6 +287,7 @@
 | [0856-score-of-parentheses](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0856-score-of-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -353,6 +355,7 @@
 | [0682-baseball-game](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0832-flipping-an-image) |
 | [3498-reverse-degree-of-a-string](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Number Theory
 |  |
 | ------- |
