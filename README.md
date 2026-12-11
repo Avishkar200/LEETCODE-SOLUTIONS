@@ -206,6 +206,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -236,6 +237,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
