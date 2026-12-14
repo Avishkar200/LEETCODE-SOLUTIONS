@@ -137,6 +137,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0141-linked-list-cycle) |
+| [0206-reverse-linked-list](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0206-reverse-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -179,6 +180,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
