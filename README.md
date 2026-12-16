@@ -152,6 +152,7 @@
 | [0171-excel-sheet-column-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
@@ -371,6 +372,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0832-flipping-an-image) |
 | [2295-replace-elements-in-an-array](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
@@ -379,6 +381,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/3312-sorted-gcd-pair-queries) |
