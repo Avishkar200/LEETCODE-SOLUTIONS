@@ -267,6 +267,7 @@
 | [0069-sqrtx](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/1201-ugly-number-iii) |
@@ -556,4 +557,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Avishkar200/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
